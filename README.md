@@ -101,11 +101,74 @@ Model Context Protocol servers that expose the API to agents.
 
 - [mcp](https://apis.io/servers/keploy/mcp/)
 
-#### Overlays (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Keploy Agentic Access](https://apis.io/agentic-access/keploy/keploy-agentic-access/)
+
+#### JSON Schema (27)
+
+The data models the API reads and writes.
+
+- [CreateAPIKeyRequest](https://apis.io/schemas/keploy/keploy-create-apikey-request/)
+- [CreateAppRequest](https://apis.io/schemas/keploy/keploy-create-app-request/)
+- [CreateClusterRequest](https://apis.io/schemas/keploy/keploy-create-cluster-request/)
+- [Envelope](https://apis.io/schemas/keploy/keploy-envelope/)
+- [EnvelopeAPIKeyCreated](https://apis.io/schemas/keploy/keploy-envelope-apikey-created/)
+- [EnvelopeAPIKeyList](https://apis.io/schemas/keploy/keploy-envelope-apikey-list/)
+- [EnvelopeApp](https://apis.io/schemas/keploy/keploy-envelope-app/)
+- [EnvelopeAppByClusterList](https://apis.io/schemas/keploy/keploy-envelope-app-by-cluster-list/)
+- [EnvelopeAppList](https://apis.io/schemas/keploy/keploy-envelope-app-list/)
+- [EnvelopeAppWithRecordingsList](https://apis.io/schemas/keploy/keploy-envelope-app-with-recordings-list/)
+- [EnvelopeBundleUpload](https://apis.io/schemas/keploy/keploy-envelope-bundle-upload/)
+- [EnvelopeClusterCreated](https://apis.io/schemas/keploy/keploy-envelope-cluster-created/)
+- [EnvelopeClusterList](https://apis.io/schemas/keploy/keploy-envelope-cluster-list/)
+- [EnvelopeDeleted](https://apis.io/schemas/keploy/keploy-envelope-deleted/)
+- [EnvelopeMappingEdit](https://apis.io/schemas/keploy/keploy-envelope-mapping-edit/)
+- [EnvelopeMockList](https://apis.io/schemas/keploy/keploy-envelope-mock-list/)
+- [EnvelopeMockSingle](https://apis.io/schemas/keploy/keploy-envelope-mock-single/)
+- [EnvelopeSubscription](https://apis.io/schemas/keploy/keploy-envelope-subscription/)
+- [EnvelopeTestCaseList](https://apis.io/schemas/keploy/keploy-envelope-test-case-list/)
+- [EnvelopeTestCaseReportList](https://apis.io/schemas/keploy/keploy-envelope-test-case-report-list/)
+- [EnvelopeTestRunReport](https://apis.io/schemas/keploy/keploy-envelope-test-run-report/)
+- [EnvelopeTestRunReportFull](https://apis.io/schemas/keploy/keploy-envelope-test-run-report-full/)
+- [EnvelopeTestRunReportList](https://apis.io/schemas/keploy/keploy-envelope-test-run-report-list/)
+- [EnvelopeTestSetReportList](https://apis.io/schemas/keploy/keploy-envelope-test-set-report-list/)
+- [GenerateTestSuitesRequest](https://apis.io/schemas/keploy/keploy-generate-test-suites-request/)
+- …and 2 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Keploy Context](https://apis.io/jsonld/keploy/keploy-context/)
+
+#### Overlays (15)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Keploy Api Keys Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-api-keys-api-phrasing-overlay/)
+- [Keploy Apps Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-apps-api-phrasing-overlay/)
+- [Keploy Branches Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-branches-api-phrasing-overlay/)
 - [Keploy Cloud Api Overlay](https://apis.io/overlays/keploy/keploy-cloud-api-overlay/)
+- [Keploy Clusters Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-clusters-api-phrasing-overlay/)
+- [Keploy Company Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-company-api-phrasing-overlay/)
+- [Keploy Generation History Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-generation-history-api-phrasing-overlay/)
+- [Keploy Jobs Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-jobs-api-phrasing-overlay/)
+- [Keploy Load Tests Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-load-tests-api-phrasing-overlay/)
+- [Keploy Recordings Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-recordings-api-phrasing-overlay/)
+- [Keploy Smartset Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-smartset-api-phrasing-overlay/)
+- [Keploy Test Reports Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-test-reports-api-phrasing-overlay/)
+- [Keploy Test Runs Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-test-runs-api-phrasing-overlay/)
+- [Keploy Test Suites Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-test-suites-api-phrasing-overlay/)
+- [Keploy Users Api Phrasing Overlay](https://apis.io/overlays/keploy/keploy-users-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Keploy API Rules](https://apis.io/rules/keploy/keploy-rules/)
 
 #### Security (2)
 
@@ -114,17 +177,24 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Keploy Authentication](https://apis.io/security/keploy/keploy-authentication/)
 - [Keploy Domain Security](https://apis.io/security/keploy/keploy-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Keploy Plans Pricing](https://apis.io/plans/keploy/keploy-plans-pricing/)
+- [Keploy Price Estimates](https://apis.io/plans/keploy/keploy-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
 - [Keploy Rate Limits](https://apis.io/rate-limits/keploy/keploy-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Keploy Finops](https://apis.io/finops/keploy/keploy-finops/)
 
 ## Where to find this API
 
@@ -133,26 +203,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.keploy.io/)
 - [Documentation](https://keploy.io/docs)
 - [Getting started](https://keploy.io/docs/server/installation/)
+- [API reference](https://keploy.io/compare/swagger)
 - [Pricing](https://keploy.io/pricing)
 - [Sign up](https://app.keploy.io)
-- [Blog](https://keploy.io/blog/sitemap.xml)
+- [Blog](https://keploy.io/blog)
+- [Security](https://keploy.io/legal/security)
+- [Trust centre](https://trust.keploy.io)
+- [Terms of service](https://keploy.io/legal/terms-of-service)
 - [Privacy policy](https://keploy.io/privacy-policy)
 - [GitHub](https://github.com/keploy)
 
 ## API Evangelist rating
 
-**Kin Score 57.1** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 60.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 55.5 |
-| Contract governance | 18.2 |
-| Operational transparency | 39.5 |
+| Contract quality | 66.7 |
+| Contract governance | 31.8 |
+| Operational transparency | 38.1 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 60.5 |
+| Access clarity | 59.6 |
 
-**Agent readiness 36.5** — agent-ready
+**Agent readiness 38.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -162,7 +236,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
@@ -177,8 +251,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/keploy/](https://apis.io/providers/keploy/).
 
